@@ -1,8 +1,7 @@
 #include <iostream>
 #include <string>
 
-struct person
-{
+struct person{ //dados dos npcs
     std::string nome;
     int vida=0,mana=0,nivel=0;
     bool ativo=true;
